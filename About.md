@@ -3,7 +3,10 @@
 
 Meal Management System is a non-commercial, open source utility application
 to make maintain meal record,account record easier.I start this project
-in my own interest. Copyright (C) 2015, Maid Ahmed Dinar.
+in my own interest.
+
+## Download
+* Meel Management System v1.2.0
 
 ## Licence info
     Meal Management System is a non-commercial, open source utility application
@@ -23,7 +26,14 @@ in my own interest. Copyright (C) 2015, Maid Ahmed Dinar.
     You should have received a copy of the GNU General Public License
     along with this program.
 
+If not, see [http://www.gnu.org/licenses/](http://www.gnu.org/licenses/).
+
 ## Language & Dependent Projects:
 This software uses - 
 * Java 1.8 with eclipse IDE
 * sqlite
+
+## Developer
+Ahmed Dinar
+
+madinar.cse@gmail.com
