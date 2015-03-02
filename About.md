@@ -5,6 +5,13 @@ Meal Management System is a non-commercial, open source utility application
 to make maintain meal record,account record easier.I start this project
 in my own interest.
 
+## Info
+This software is to use for maintain meals,account & bazar record.This software
+also counts number of meals,meal rate,total amount,total meal & spended ammount of
+money.It updates all record as soon as any single record updated.
+
+**This software is under testing.But good to use.**
+
 ## Download
 * Meel Management System v1.2.0
 
