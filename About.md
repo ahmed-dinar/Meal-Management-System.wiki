@@ -21,7 +21,7 @@ in my own interest. Copyright (C) 2015, Maid Ahmed Dinar.
     GNU General Public License for more details.
 
     You should have received a copy of the GNU General Public License
-    along with this program.  If not, see [http://www.gnu.org/licenses/](http://www.gnu.org/licenses/).
+    along with this program.
 
 ## Language & Dependent Projects:
 This software uses - 
