@@ -38,8 +38,8 @@ If not, see [http://www.gnu.org/licenses/](http://www.gnu.org/licenses/).
 ## Language & Dependent Projects:
 This software uses - 
 * Java 1.7 with eclipse IDE
-* sqlite
-*
+* Sqlite
+* Launch4j
 
 ## Developer
 Ahmed Dinar
