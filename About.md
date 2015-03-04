@@ -10,7 +10,7 @@ This software is to use for maintain meals,account & bazar record.This software
 also counts number of meals,meal rate,total amount,total meal & spended ammount of
 money.It updates all record as soon as any single record updated.
 
-**This software is under testing.But good to use.**
+**This software is under testing.**
 
 ## Download
 * Meel Management System v1.2.0
@@ -37,8 +37,9 @@ If not, see [http://www.gnu.org/licenses/](http://www.gnu.org/licenses/).
 
 ## Language & Dependent Projects:
 This software uses - 
-* Java 1.8 with eclipse IDE
+* Java 1.7 with eclipse IDE
 * sqlite
+*
 
 ## Developer
 Ahmed Dinar
